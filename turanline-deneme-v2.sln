@@ -1,0 +1,74 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TuranLine.Entity", "TuranLine.Entity\TuranLine.Entity.csproj", "{BC9DD549-3776-4097-BD9D-2C5C7855A477}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TuranLine.DataAccess", "TuranLine.DataAccess\TuranLine.DataAccess.csproj", "{6158C9A9-7896-426B-BA16-473FCF1EFCFB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TuranLine.API", "TuranLine.API\TuranLine.API.csproj", "{7073C537-E760-491F-88C6-D429F1C1D459}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TuranLine.DTO", "TuranLine.DTO\TuranLine.DTO.csproj", "{301FC948-95E8-4DC7-879B-3EB634AA7062}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TuranLine.Business", "TuranLine.Business\TuranLine.Business.csproj", "{B8E784D7-E47F-4510-BA09-9C561BA9DF6B}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "TuranLine.Web", "TuranLine.Web\", "{039839F5-9A2F-5A20-7C72-36519130E7BF}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8.1"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_55863"
+		Debug.AspNetCompiler.PhysicalPath = "TuranLine.Web\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_55863\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_55863"
+		Release.AspNetCompiler.PhysicalPath = "TuranLine.Web\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_55863\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "55863"
+		SlnRelativePath = "TuranLine.Web\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC9DD549-3776-4097-BD9D-2C5C7855A477}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC9DD549-3776-4097-BD9D-2C5C7855A477}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC9DD549-3776-4097-BD9D-2C5C7855A477}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC9DD549-3776-4097-BD9D-2C5C7855A477}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6158C9A9-7896-426B-BA16-473FCF1EFCFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6158C9A9-7896-426B-BA16-473FCF1EFCFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6158C9A9-7896-426B-BA16-473FCF1EFCFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6158C9A9-7896-426B-BA16-473FCF1EFCFB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7073C537-E760-491F-88C6-D429F1C1D459}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7073C537-E760-491F-88C6-D429F1C1D459}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7073C537-E760-491F-88C6-D429F1C1D459}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7073C537-E760-491F-88C6-D429F1C1D459}.Release|Any CPU.Build.0 = Release|Any CPU
+		{301FC948-95E8-4DC7-879B-3EB634AA7062}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{301FC948-95E8-4DC7-879B-3EB634AA7062}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{301FC948-95E8-4DC7-879B-3EB634AA7062}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{301FC948-95E8-4DC7-879B-3EB634AA7062}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8E784D7-E47F-4510-BA09-9C561BA9DF6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8E784D7-E47F-4510-BA09-9C561BA9DF6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8E784D7-E47F-4510-BA09-9C561BA9DF6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8E784D7-E47F-4510-BA09-9C561BA9DF6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{039839F5-9A2F-5A20-7C72-36519130E7BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{039839F5-9A2F-5A20-7C72-36519130E7BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{039839F5-9A2F-5A20-7C72-36519130E7BF}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{039839F5-9A2F-5A20-7C72-36519130E7BF}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {055B1F86-AB2C-4258-8B9A-CE9B842D54A0}
+	EndGlobalSection
+EndGlobal
