@@ -1,0 +1,9 @@
+[phases.build]
+cmd = "dotnet publish TuranLine.API/TuranLine.API.csproj -c Release -o /app/bin"
+
+[phases.start]
+cmd = "cd /app/bin && dotnet TuranLine.API.dll"
+
+[variables]
+ASPNETCORE_URLS = "http://*:$PORT"
+ASPNETCORE_ENVIRONMENT = "Production"
