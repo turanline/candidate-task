@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="12.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TuranLine.DataAccess\TuranLine.DataAccess.csproj" />
+    <ProjectReference Include="..\TuranLine.DTO\TuranLine.DTO.csproj" />
+    <ProjectReference Include="..\TuranLine.Entity\TuranLine.Entity.csproj" />
+  </ItemGroup>
+
+</Project>
